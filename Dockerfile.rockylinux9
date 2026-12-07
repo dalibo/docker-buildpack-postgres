@@ -1,4 +1,4 @@
-FROM dalibo/buildpack-python:rockylinux9
+FROM ghcr.io/dalibo/buildpack-python:rockylinux9
 
 RUN set -ex; \
     yum -qy install \

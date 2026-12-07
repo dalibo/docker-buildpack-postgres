@@ -1,4 +1,4 @@
-FROM dalibo/buildpack-python:bookworm
+FROM ghcr.io/dalibo/buildpack-python:bookworm
 
 RUN set -ex; \
     apt-get update -y; \

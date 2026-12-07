@@ -1,4 +1,4 @@
-FROM dalibo/buildpack-python:rockylinux8
+FROM ghcr.io/dalibo/buildpack-python:rockylinux8
 
 ADD pgdg-eol.repo /etc/yum.repos.d/pgdg-eol.repo
 RUN set -ex; \
