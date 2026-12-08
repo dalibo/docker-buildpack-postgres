@@ -9,8 +9,8 @@ Buildpack image for development of PostgreSQL tooling:
 Instead of loading all versions in all images,
 PostgreSQL versions are distributed in images.
 Older PostgreSQL are installed on older distributions.
-Odd PostgreSQL versions are on RHEL
-while even PostgreSQL versions are on Debian.
+Even PostgreSQL versions are on RHEL
+while odd PostgreSQL versions are on Debian.
 
 ## Tags
 
