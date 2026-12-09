@@ -24,6 +24,7 @@ jobs:
       matrix:
         tag:
           - bookworm
+          - resolute
           - rockylinux8
           - rockylinux9
           - rockylinux10
