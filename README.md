@@ -14,6 +14,7 @@ while odd PostgreSQL versions are on Debian.
 
 ## Tags
 
+- `resolute` with PostgreSQL 19 and 17.
 - `rockylinux10` with PostgreSQL 18 and 16.
 - `trixie` with PostgreSQL 19, 17 and 15.
 - `rockylinux9` with PostgreSQL 18, 16 and 14.
